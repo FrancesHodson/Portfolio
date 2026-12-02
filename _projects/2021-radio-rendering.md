@@ -9,18 +9,18 @@ image: /assets/images/radio-machine-cad.jpg
 imagealt: Hand-drawn truss design with calculations.
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+> In this project, I attempted to design a truss for a pedestrian bridge, including cross-section, material, and configuration. My goals for this project were to create a structure that met the required factor of safety and met all design requirements while still minimizing total weight. 
+> 
 
-For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
+My first step was to create a truss design. I made the truss the minimum size requirements (12m long and 2 m tall) to minimize the amount of material I needed. I went with the following design, including a zero-force-member in the middle to provide additional support. (image)
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+For the purposes of my project, I assumed the structure was simply supported and neglected any change that may happen due to temperature. 
 
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+To decide what material and cross-section I should use for this bridge, I first needed to investigate the forces ocurring in each member due to the distributed load it would be required to handle (30kN). I started by calculating the reactions at the supports and then turning the distributed loads into point loads at each of the bottom joints (image).
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+Then I used a combination of the method of joints and method of sections to find the loads in every member, and used symmetry so I wouldn't re-calculate everything for the second half of the truss. (image)
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+Next, since the maximum allowable deflection is 25mm, I would need a way to calculate deflection for my truss to ensure it didn't exceed that. I decided to use the unit load method, so the next step was to recalculate the force in every member if there wre just a 1kN load at the midspan of the bridge. (image)
 
 I was inspired by this old radio when I made this rendering:
 
