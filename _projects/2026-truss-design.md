@@ -8,7 +8,6 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss.png
 imagealt: Hand-drawn truss design with calculations.
 ---
-
 <style>
   img[src*="truss.png"] { object-fit: contain !important; height: auto !important; aspect-ratio: auto !important; max-height: none !important; }
   .img-single { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; border-radius: 4px; }
