@@ -5,18 +5,19 @@ description: Advanced Statics Problem and Analysis
 technologies:
   - Hand Calculations and Excel
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
+image: /assets/images/truss.png
 imagealt: Hand-drawn truss design with calculations.
 ---
 
 > In this project, I attempted to design a truss for a pedestrian bridge, including cross-section, material, and configuration. My goals for this project were to create a structure that met the required factor of safety and met all design requirements while still minimizing total weight. 
 > 
 
-My first step was to create a truss design. I made the truss the minimum size requirements (12m long and 2 m tall) to minimize the amount of material I needed. I went with the following design, including a zero-force-member in the middle to provide additional support. (image)
+My first step was to create a truss design. I made the truss the minimum size requirements (12m long and 2 m tall) to minimize the amount of material I needed. I went with the following design, including a zero-force-member in the middle to provide additional support. I made free body diagrams to decide how I would split of the 30 Kn distributed load among the joints.  
+![Free body diagrams of the truss]({{ "/assets/images/firstFBDs.png" | relative_url }}){: .inline-image-l}
 
 For the purposes of my project, I assumed the structure was simply supported and neglected any change that may happen due to temperature. 
 
-To decide what material and cross-section I should use for this bridge, I first needed to investigate the forces ocurring in each member due to the distributed load it would be required to handle (30kN). I started by calculating the reactions at the supports and then turning the distributed loads into point loads at each of the bottom joints (image).
+To decide what material and cross-section I should use for this bridge, I first needed to investigate the forces ocurring in each member due to the distributed load it would be required to handle. I started by calculating the reactions at the supports and then turning the distributed loads into point loads at each of the bottom joints (image).
 
 Then I used a combination of the method of joints and method of sections to find the loads in every member, and used symmetry so I wouldn't re-calculate everything for the second half of the truss. (image)
 
