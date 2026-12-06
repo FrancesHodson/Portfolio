@@ -1,17 +1,18 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Agricultural Hexacopter
+description: An agricultural drone that I designed and built
 technologies:
-  - SolidWorks
+  - Onshape
   - Machining
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+>Last year, I challenged myself and my teammates to create an agricultural drone. The purpose of this drone is to help farmers apply targeted treatments to parts of their crop to help produce a high, even yield of crops. 
+>I knew I wanted the tank to be around 1.5 gallons, which weighs roughly 13 pounds. This was a heavier payload then I'd ever worked with before, so I knew it would be hard to generate lift. For this reason, I went with a hexacopter rather than a standard quadcopter because six motors can produce more thrust than four. Not long after having this idea, we had created a CAD model of the finished drone:
+>
 
 In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
