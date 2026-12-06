@@ -13,15 +13,17 @@ imagealt: Hand-drawn truss design with calculations.
 > 
 
 My first step was to create a truss design. I made the truss the minimum size requirements (12m long and 2 m tall) to minimize the amount of material I needed. I went with the following design, including a zero-force-member in the middle to provide additional support. I made free body diagrams to decide how I would split of the 30 Kn distributed load among the joints.  
-![Free body diagrams of the truss]({{ "/assets/images/firstFBDs.png" | relative_url }}){: .inline-image-l}
 
 For the purposes of my project, I assumed the structure was simply supported and neglected any change that may happen due to temperature. 
 
-To decide what material and cross-section I should use for this bridge, I first needed to investigate the forces ocurring in each member due to the distributed load it would be required to handle. I started by calculating the reactions at the supports and then turning the distributed loads into point loads at each of the bottom joints (image).
+To decide what material and cross-section I should use for this bridge, I first needed to investigate the forces ocurring in each member due to the distributed load it would be required to handle. I started by calculating the reactions at the supports and then turning the distributed loads into point loads at each of the bottom joints.
+![Overall free body diagrams of the truss]({{ "/assets/images/firstFBDs.png" | relative_url }}){: .inline-image-l}
 
-Then I used a combination of the method of joints and method of sections to find the loads in every member, and used symmetry so I wouldn't re-calculate everything for the second half of the truss. (image)
+Then I used a combination of the method of joints and method of sections to find the loads in every member, and used symmetry so I wouldn't re-calculate everything for the second half of the truss. 
+![Calculations and diagrams of forces on each joint]({{ "/assets/images/Calculations1.jpg" | relative_url }}){: .inline-image-l}
 
-Next, since the maximum allowable deflection is 25mm, I would need a way to calculate deflection for my truss to ensure it didn't exceed that. I decided to use the unit load method, so the next step was to recalculate the force in every member if there wre just a 1kN load at the midspan of the bridge. (image)
+Next, since the maximum allowable deflection is 25mm, I would need a way to calculate deflection for my truss to ensure it didn't exceed that. I decided to use the unit load method, so the next step was to recalculate the force in every member as if there were just a 1kN load at the midspan of the bridge. 
+![Free body diagram of the truss with a unit load]({{ "/assets/images/firstFBDs.png" | relative_url }}){: .inline-image-l}
 
 I was inspired by this old radio when I made this rendering:
 
