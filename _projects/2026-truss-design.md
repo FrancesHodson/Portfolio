@@ -56,3 +56,5 @@ Once the material and cross section were selected, we could recalculate everythi
 </div>
 
 With all of the goals met, we have a good bridge with a factor of safety of 2 or higher.
+
+![Excel spreadsheet including self weight]({{ "/assets/images/Spreadsheetwithsw.png" | relative_url }}){: .img-single}
