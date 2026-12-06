@@ -9,7 +9,7 @@ image: /assets/images/truss.png
 imagealt: Hand-drawn truss design with calculations.
 ---
 
-<style>
+<img[src*="truss.png"] { object-fit: contain !important; height: auto !important; aspect-ratio: auto !important; max-height: none !important; }>
   .img-single { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; border-radius: 4px; }
   .img-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 1.5rem 0; }
   .img-row img { flex: 1 1 200px; min-width: 0; max-width: 100%; height: auto; border-radius: 4px; }
