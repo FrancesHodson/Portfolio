@@ -26,8 +26,13 @@ Next, since the maximum allowable deflection is 25mm, I would need a way to calc
 ![Free body diagram of the truss with unit load.]({{ "/assets/images/unitLoadFBD.jpg" | relative_url }}){: .inline-image-l}
 ![Calculations with the unit load]({{ "/assets/images/unitLoadCalculations.png" | relative_url }}){: .inline-image-l}
 
-Then I put all of my numbers into an excel sheet and used the following equations to account for deflection and buckling.
-![Free body diagram of the truss with a unit load]({{ "/assets/images/Unit load equation.png" | relative_url }}){: .inline-image-l}
+Then I put all of my numbers into an excel sheet and used the following equations to account for stress, deflection, and buckling.
+![Unit load deflection equation]({{ "/assets/images/Unit load equation.png" | relative_url }}){: .inline-image-l}
+![Buckling equation]({{ "/assets/images/bucklingEqn.png" | relative_url }}){: .inline-image-l}
+
+Next I chose my material. Since one of the goals in to minimize weight, I went with a low density material, aluminum. In selecting the cross-sectional shape, I chose an I-beam because it's maximizing moment of inertia and putting the most material where the bending stress is the highest. When changing numbers around in the excel sheet, I quickly realized that the stress was not going to be the problem because I could make unreasonably small beams if only accounting for that. Ti figure out the dimensions for the beam, I found the minimum moment of inertia required to withstand the greatest force (on beam GH/IH) and I got 293107 mm^4. 
+
+
 
 
 
