@@ -4,7 +4,7 @@
 
 > Last year, I challenged myself and my teammates to create an agricultural drone. The purpose of this drone is to help farmers apply targeted treatments to parts of their crop to help produce a high, even yield of crops.
 >
-> I knew I wanted the tank to be around 1.5 gallons, which weighs roughly 13 pounds. This was a heavier payload than I'd ever worked with before, so I knew it would be hard to generate lift. For this reason, I went with a hexacopter rather than a standard quadcopter because six motors can produce more thrust than four. Not long after having this idea, we had created a CAD model of the finished drone:
+> I knew I wanted the tank to be around 1.5 gallons, which weighs roughly 13 pounds. This was a heavier payload than I'd ever worked with before, so I knew it would be hard to generate lift. For this reason, I went with a hexacopter rather than a standard quadcopter because six motors can produce more thrust than four. Not long after having this idea, we had created a CAD model of the finished drone.
 
 We needed to resist the vibrations that would be produced by the six motors while also keeping the frame as lightweight as possible. For these reasons, we decided to make the drone primarily out of carbon fiber, with some minor parts made out of PLA. I created manufacturing drawings for carbon fiber plates in Onshape, including hole tables, dimensioned outlines, and tolerances per ASME Y14.5.
 
