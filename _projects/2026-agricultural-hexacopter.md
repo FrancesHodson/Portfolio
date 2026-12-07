@@ -16,3 +16,6 @@ imagealt: CAD image of hexacopter.
 
 
 We needed to resist the vibrations that would be produced by the six motors while also keeping the frame as lightweight as possible. For these reasons, we decided to make the drone primarily out of carbon fiber, with some minor parts made out of PLA. I created manufacturing drawings for carbon fiber plates in Onshape, including hole tables, dimensioned outlines, and tolerances per ASME Y14.5. 
+PlateDrawing.png
+
+After the parts were created, we could begin the initial construction. We opted for 25mm diameter carbon fiber tubes for strength and weight and mounted T-Motor MN3510 motors to the ends.
