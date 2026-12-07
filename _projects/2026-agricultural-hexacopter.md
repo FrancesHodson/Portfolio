@@ -16,16 +16,19 @@ imagealt: CAD image of hexacopter.
 
 
 We needed to resist the vibrations that would be produced by the six motors while also keeping the frame as lightweight as possible. For these reasons, we decided to make the drone primarily out of carbon fiber, with some minor parts made out of PLA. I created manufacturing drawings for carbon fiber plates in Onshape, including hole tables, dimensioned outlines, and tolerances per ASME Y14.5. 
-PlateDrawing.png
+PlateDrawing.png - alt: manufacturing drawing of top plate including hole diagram. 
 
 After the parts were created, we could begin the initial construction. We opted for 25mm diameter carbon fiber tubes for strength and weight and mounted T-Motor MN3510 motors to the ends.
-HexacopterReal.png
+HexacopterReal.png - alt: The hexacopter fully constructed without tank or electronics.
 
 Now that the frame is figured out, we needed to configure the sprayer system. We started by using silicon tubes, clamps, and y and elbow connectors to route the water into four different solenoids. This would increase the area the drone is able to spray at once. When testing the setup attached to our 12 volt diaphragm pump, we realized that even on the pumps lowest setting, pressure was building up in the tubes. To fix this problem, we needed to reroute the excess water back into the tank. For this purpose we used a valve that would allow water to pass only when the water hits a threshold, and water going through there would just return to the tank. 
 
 
-I also realized we would need a way to limit the amount of varying weight distribution in the tank. Initially, our plan was to insert 3D printed walls that would still allow the water to move under to reduce the sloshing. 
+I also realized we would need a way to limit the amount of varying weight distribution in the tank since it could easily offset the balance of the drone. Initially, our plan was to insert 3D printed walls that would still allow the water to move under to reduce the sloshing. 
 tank+pump Cad.png - alt: CAD of the original tank plan and the pump.
 
-However, after that proved to be very tricky to do without cutting apart the tank and also wouldn't totally prevent sloshing since the water can move under, we decided to use feul cell foam blocks. This is the same material used in race car gas tanks to prevent sloshing, so it serves exactly the purpose we need. Before inserting the foam, this is what the water setup looked like:
+However, after that proved to be very tricky to do without cutting apart the tank and also wouldn't totally prevent sloshing since the water can move under, we decided to use fuel cell foam blocks. This is the same material used in race car gas tanks to prevent sloshing, so it serves exactly the purpose we need. Before inserting the foam, this is what the water system setup looked like:
+tankimage.png - alt: The tank with the tubing, pump, and nozzle attatched.
+
+At this point, the drone is awaiting further construction by the electrical team, but I conitinue to be hands-on in communicating with them and assisting them, and the drone is expected to fly in the coming weeks. 
 
