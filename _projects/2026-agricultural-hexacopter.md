@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Agricultural Hexacopter
-description: Creating an agricultural sprayer drone
+description: Creating an Agricultural Sprayer Drone
 technologies:
   - Onshape
   - Machining
