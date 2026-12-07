@@ -9,6 +9,7 @@ featured: false
 image: /assets/images/hexacopterCAD.png
 imagealt: Hexacopter CAD frame completed
 ---
+
 <style>
   .img-single { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; border-radius: 4px; }
 </style>
