@@ -16,5 +16,3 @@ imagealt: CAD image of hexacopter.
 >hexacopterCAD.png
 
 We needed to resist the vibrations that would be produced by the six motors while also keeping the frame as lightweight as possible. For these reasons, we decided to make the drone primarily out of carbon fiber, with some minor parts made out of PLA. 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
-
