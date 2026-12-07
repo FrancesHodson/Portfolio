@@ -30,7 +30,7 @@ Now that the frame is figured out, we needed to configure the sprayer system. We
 
 I also realized we would need a way to limit the amount of varying weight distribution in the tank since it could easily offset the balance of the drone. Initially, our plan was to insert 3D-printed walls that would still allow the water to move under to reduce the sloshing.
 
-![CAD of the original tank plan and the pump]({{ "/assets/images/tank%2Bpump%20Cad.png" | relative_url }}){: .img-single}
+![CAD of the original tank plan and the pump]({{ "/assets/images/tank+pump Cad.png" | relative_url }}){: .img-single}
 
 However, after that proved to be very tricky to do without cutting apart the tank and also wouldn't totally prevent sloshing since the water can move under, we decided to use fuel cell foam blocks. This is the same material used in race car gas tanks to prevent sloshing, so it serves exactly the purpose we need. Before inserting the foam, this is what the water system setup looked like:
 
