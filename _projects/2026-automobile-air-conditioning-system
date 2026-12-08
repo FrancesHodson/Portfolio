@@ -20,15 +20,15 @@ imagealt: Automobile air conditioning system
 In this project, I was tasked with redesigning an automobile air-conditioning system with a new refrigerant, R-1234yf, instead of R-134a. Here are the calculations I completed to analyze that switch:
 
 <div class="img-grid">
-  <img src="{{ '/assets/images/acsystpage1.png' | relative_url }}" alt="Page 1 of thermodynamic calculations">
-  <img src="{{ '/assets/images/acsystpage2.png' | relative_url }}" alt="Page 2 of thermodynamic calculations">
-  <img src="{{ '/assets/images/acsystpage3.png' | relative_url }}" alt="Page 3 of thermodynamic calculations">
-  <img src="{{ '/assets/images/acsystpage4.png' | relative_url }}" alt="Page 4 of thermodynamic calculations">
+  <img src="{{ '/assets/acsystpage1.png' | relative_url }}" alt="Page 1 of thermodynamic calculations">
+  <img src="{{ '/assets/acsystpage2.png' | relative_url }}" alt="Page 2 of thermodynamic calculations">
+  <img src="{{ '/assets/acsystpage3.png' | relative_url }}" alt="Page 3 of thermodynamic calculations">
+  <img src="{{ '/assets/acsystpage4.png' | relative_url }}" alt="Page 4 of thermodynamic calculations">
 </div>
 
 The last step was to create the state table:
 
-![State table including pressure, phase, enthalpy, entropy, and specific volume]({{ "/assets/images/statetable.png" | relative_url }}){: .img-single}
+![State table including pressure, phase, enthalpy, entropy, and specific volume]({{ "/assets/statetable.png" | relative_url }}){: .img-single}
 
 Changing refrigerant requires changes to the compressor and expansion valve even though the cooling capacity and evaporator temperature are unchanged.
 
@@ -40,4 +40,4 @@ With speed and volumetric efficiency unchanged, the compressor displacement must
 Compressor power increases about 10.5% (1.98 vs. 1.79 kW) and the COP drops about 9.5% (3.29 vs. 3.63).
 The increase in power is modest because the larger mass flow is partly offset by a smaller specific work (29.4 vs. 35.6 kJ/kg), helped by the lower pressure ratio (3.49 vs. 3.64).
 
-The expansion valve must pass about 34% more mass flow across a slightly smaller pressure drop (9.29 vs. 9.56 bar), and the refrigerant leaves it with a higher quality (0.396 vs. 0.329), so the valve needs a larger flow capacity and must be resized.
+The expansion valve must pass about 34% more mass flow across a slightly smaller pressure drop (9.29 vs. 9.56 bar), and the refrigerant leaves it with a higher quality
