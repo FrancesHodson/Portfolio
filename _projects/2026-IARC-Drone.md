@@ -5,32 +5,18 @@ description: Creating the Mechanical Aspects of IARC Competition Drone
 technologies:
   - Onshape
   - SimScale
-featured: false   # change to true to always show this project on your home page
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/IARCReal.jpg
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+imagealt: Image of fully constructed IARC competition drone
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+Lat semester my team decided to go after the International Aerial Robotics Competition. IARC is a mission based competition where the missions are deemed "impossible" at the time of assignment. The current challenge has already run for two years (and will continue until it is solved). The goal is simple: identify the locations of several landmines and find a safe path through them. The mines referred to here are "victim-activated," and go off when a victim steps on or near them. While these mines are used to target soldiers, after the fighting clears out of n area, the main victims are civilians and children that live nearby. 
 
-As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+The solution is composed of four parts. 1 leader drone and 3 followers. At the beginning of the year, my team trusted me with the mechanical aspects of these drones. There is one very tricky consideration though: none of the drones are allowed to weigh more than a pound. Another member designed a frame last year, but due to a lack of time, it had several issues.
+image
 
+The propellors didn't have enough clearance and they would sometimes hit the frame during flight tests. Additionally, even with it's compact design, it was too heavy. All the computing needs to be self contained and fully autonomous, so theres not a lot of weight left for the frame to take up. I decided to do a full redesign. Here's what I came up with:
+image
 
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
-
-
-This is how I solved the problem:
-
-```python
-import numpy as np
-import matplotlib.pyplot as plt
-
-x = np.linspace(0, 10, 500)
-plt.plot(x, np.sin(x), label="sin(x)")
-plt.plot(x, np.cos(x), label="cos(x)")
-plt.legend()
-```
-
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
 
 
