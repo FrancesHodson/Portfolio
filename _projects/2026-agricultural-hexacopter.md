@@ -5,7 +5,7 @@ description: Creating an Agricultural Sprayer Drone
 technologies:
   - Onshape
   - Machining
-featured: false
+featured: true
 image: /assets/images/hexacopterCAD.png
 imagealt: Hexacopter CAD frame completed
 ---
