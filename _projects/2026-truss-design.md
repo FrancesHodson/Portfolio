@@ -3,7 +3,8 @@ layout: project
 title: Bridge Design Problem
 description: Advanced Statics Problem and Analysis
 technologies:
-  - Hand Calculations and Excel
+  - Hand Calculations
+  - Excel
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss.png
 imagealt: Hand-drawn truss design with calculations.
@@ -15,7 +16,7 @@ imagealt: Hand-drawn truss design with calculations.
   .img-row img { flex: 1 1 200px; min-width: 0; max-width: 100%; height: auto; border-radius: 4px; }
 </style>
 
-> In this project, I attempted to design a truss for a pedestrian bridge, including cross-section, material, and configuration. My goals for this project were to create a structure that met the required factor of safety and met all design requirements while still minimizing total weight.
+> In this project, designed a truss for a pedestrian bridge, including cross-section, material, and configuration. My goals for this project were to create a structure that met the required factor of safety and met all design requirements while still minimizing total weight.
 
 My first step was to create a truss design. I made the truss the minimum size requirements (12m long and 2 m tall) to minimize the amount of material I needed. I went with the following design, including a zero-force-member in the middle to provide additional support.
 
