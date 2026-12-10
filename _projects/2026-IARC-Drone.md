@@ -10,7 +10,7 @@ image: /assets/images/IARCReal.jpg
 imagealt: Image of fully constructed IARC competition drone
 ---
 
-Lat semester my team decided to go after the International Aerial Robotics Competition. IARC is a mission based competition where the missions are deemed "impossible" at the time of assignment. The current challenge has already run for two years (and will continue until it is solved). The goal is simple: identify the locations of several landmines and find a safe path through them. The mines referred to here are "victim-activated," and go off when a victim steps on or near them. While these mines are used to target soldiers, after the fighting clears out of n area, the main victims are civilians and children that live nearby. 
+Last semester my team decided to go after the International Aerial Robotics Competition. IARC is a mission based competition where the missions are deemed "impossible" at the time of assignment. The current challenge has already run for two years (and will continue until it is solved). The goal is simple: identify the locations of several landmines and find a safe path through them. The mines referred to here are "victim-activated," and go off when a victim steps on or near them. While these mines are used to target soldiers, after the fighting clears out of n area, the main victims are civilians and children that live nearby. 
 
 The solution is composed of four parts. 1 leader drone and 3 followers. At the beginning of the year, my team trusted me with the mechanical aspects of these drones. There is one very tricky consideration though: none of the drones are allowed to weigh more than a pound. Another member designed a frame last year, but due to a lack of time, it had several issues.
 image
